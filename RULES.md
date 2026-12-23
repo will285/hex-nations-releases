@@ -1,6 +1,6 @@
 # Hex Nations: rules and how to play
 
-This page covers alpha release 0.3.0. Numbers may change as the game is balanced.
+This page covers alpha release 0.4.0. Numbers may change as the game is balanced.
 For what the game is and how to install it, see the [README](README.md).
 
 - [The goal](#the-goal)
@@ -23,6 +23,10 @@ For what the game is and how to install it, see the [README](README.md).
 - [Technology](#technology)
 - [Studies](#studies)
 - [War](#war)
+- [Borders](#borders)
+- [Holding land and forts](#holding-land-and-forts)
+- [Harpooners](#harpooners)
+- [Sieges and conquest](#sieges-and-conquest)
 - [Score, medals, and par](#score-medals-and-par)
 - [The Daily Island](#the-daily-island)
 - [Ending your turn](#ending-your-turn)
@@ -33,9 +37,12 @@ For what the game is and how to install it, see the [README](README.md).
 
 ## The goal
 
-Control the number of tiles you chose on the New Game screen (45 in the standard game) before the turn
-limit (150 turns) runs out. Tiles you claim with Gold, tiles your towns start with, and tiles your people
-settle all count.
+Control the number of tiles you chose on the New Game screen (90 in the standard game) before the turn
+limit (200 turns) runs out. Tiles you claim with Gold, tiles your towns start with, tiles your people settle,
+and the land of towns you take in war all count.
+
+With War on there is a second way to win: be the last nation left (see
+[Sieges and conquest](#sieges-and-conquest)).
 
 If the turns run out first, the nation holding the most land wins. An exact tie has no winner, and in a
 solo game (no rivals) running out of time means the game ends without a winner.
@@ -52,7 +59,7 @@ solo game (no rivals) running out of time means the game ends without a winner.
 4. Tap **Tech** and buy your first technology as soon as you have 20 Science.
 5. Each person your capital gains settles a free tile for you. Spend spare Gold on tiles ringed in white,
    next to your border, to grow faster.
-6. When your capital reaches 3 population, train a **Founder** and walk it at least 6 tiles away to found
+6. When your capital reaches 3 population, train a **Founder** and walk it at least 5 tiles away to found
    a second town. New towns are the cheapest way to gain land.
 7. Press **End Turn**. If it won't let you, it will show you the town or unit that still needs orders.
 
@@ -70,8 +77,8 @@ A first game is guided: a card at the top right names one step at a time (see
 | Map size | Small (26 x 18), Medium (34 x 23), Large (42 x 28), Extra Large (52 x 34) |
 | Islands | Small (many islands), Medium, Large (fewer islands) |
 | Bridges | Few, Some, Many |
-| Win at | 30, 45, 60, 80, or 100 tiles, as many as the map size allows |
-| Turn limit | 100, 150, 200, or none |
+| Win at | 60, 90, 120, 160, or 200 tiles: up to 90 on a Small map, 120 on Medium, 160 on Large, and 200 on Extra Large |
+| Turn limit | 150, 200, 300, or none |
 | Rivals | None (play solo), or up to 1 rival on a Small map, 2 on Medium, and 3 on Large and Extra Large (1 by default), at a steady or relaxed pace |
 | War | On (the default) or Off, peaceful. Only asked when you have rivals: a solo game has no war |
 | Charter | None, Stonewrights, Lorekeepers, or Windborn |
@@ -109,9 +116,10 @@ War on) fight. They take the colours you didn't, and names such as Cirrus League
   menu pauses them). The turn limit counts rounds.
 - **Starting places.** The map is made with a capital site for every nation, spread well apart.
 - **Pace.** Steady rivals play as well as they can. Relaxed rivals buy land only while they are behind a
-  pace that would win on turn 75, and their land (bought or settled) stops one tile short of the win
-  target, so a relaxed rival can never win outright, only by holding the most land when time runs out.
-- **Towns** can't be founded within 5 tiles of any nation's town or city, so land near a rival is
+  pace that would win on turn 140, and their land (bought or settled) stops one tile short of the win
+  target, so a relaxed rival can never win outright, only by holding the most land when time runs out. At war
+  they fight and hold land, but they never start a war or enter a town.
+- **Towns** must be more than 4 tiles from any nation's town or city, so land near a rival is
   contested. Land another nation owns can't be claimed.
 - **The standings** panel under the top bar shows every nation's land against the target, leader first.
   With War on, tap it to see the list of nations and whether you are at war with each. Tap a rival's town
@@ -135,7 +143,7 @@ The world is made of hexagonal tiles. Land comes in six kinds; everything else i
 | Open Sky | Nothing | Airships only |
 
 Bridges join some islands. Units on foot can cross them, and your borders can reach across them. Islands
-without a bridge can only be reached by Airship, or by a bridge or Sky Dock of your own (see
+without a bridge can only be reached by Airship, or by a bridge of your own (see
 [Bridges and Sky Docks](#bridges-and-sky-docks)).
 
 The **island rim** is land with at least 2 Open Sky tiles beside it. Sail Mills and Sky Docks can only stand
@@ -188,8 +196,12 @@ Only tiles you own yield anything. Every owned tile belongs to one town or city.
 ## Towns and cities
 
 **Founding.** Your capital is your first town. It needs an island of at least 8 tiles, joined by bridges to
-enough land to win. Later towns are founded by Founders, and must be more than 5 tiles from any town or
+enough land to win. Later towns are founded by Founders, and must be more than 4 tiles from any town or
 city, yours or a rival's. A new town claims the free tiles around its center.
+
+**The price of spreading out.** Your first Founder costs 60 Production. Each one after costs 30 more for every
+town you have beyond the capital, every Founder you have on the map, and every other town already training
+one, so 60, 90, 120, and so on. The price is fixed when the town starts training it.
 
 **Population.** A town supports one person for every 2 Food it makes each turn. While there is room it
 gains a person every 7 turns (Hearthlore makes it twice as fast), and each new person settles a tile (see
@@ -206,8 +218,9 @@ land inside that reach.
   city you already have. Towns already growing into cities count as cities here.
 - The price and population needed are fixed when the town starts growing.
 
-A city's buildings yield +1 of each resource they make, its borders reach a tile further, and its trade
-routes are worth more.
+When a town becomes a city, its people settle up to 3 free tiles in reach at once, chosen as a new person's
+tile is. From then on its buildings yield +1 of each resource they make, its borders reach a tile further, and
+its trade routes are worth more.
 
 **The town card.** Tap a town to see whether it is a town or city, how far its borders reach, its
 population against what its Food supports and when it next grows or shrinks, whether its next person has
@@ -235,11 +248,13 @@ its Production.
 | Unit | Production | Needs |
 |---|---|---|
 | Builder | 30 | Nothing |
-| Founder | 60 | A town of at least 3 population; 2 of its people leave with it |
+| Founder | 60, and 30 more each time (see [Towns and cities](#towns-and-cities)) | A town of at least 3 population; 2 of its people leave with it |
 | Soldier | 35 | Nothing |
 | Airship | 50 | Skysails |
+| Harpooner | 45 | Skysails, in a game with War on |
 
-**Buildings.** You pick the tile after the building. A tile can hold one building and one improvement.
+**Buildings.** You pick the tile after the building. A tile can hold one building and one improvement,
+but a fort and a building can't share a tile.
 
 | Building | Production | Yields | Built on | Needs |
 |---|---|---|---|---|
@@ -320,13 +335,17 @@ first, the finished Founder waits until it grows back.
 | Rain Catcher | +1 Food | Meadow, Heath, Dustflat | Nothing |
 | Cliff Garden | +1 Food | Crags | Cliffworks |
 | Lantern Path | +1 Gold, and it is a road | Any land but Spires, yours or unclaimed | Wayfinding |
+| Fort | Nothing, but it helps the unit in it defend (see [Holding land and forts](#holding-land-and-forts)) | Your land but Spires, without a building or another improvement | Warding, in a game with War on |
 
 With Anchorstones a Builder can also spend a use to bridge Open Sky (see
 [Bridges and Sky Docks](#bridges-and-sky-docks)), and from one of your towns it can lay a whole road to
 another (see [Lantern Paths and trade routes](#lantern-paths-and-trade-routes)).
 
-**Soldier.** Moves, guards, and when your nation is at war, attacks enemy units and holds enemy land (see
-[War](#war)). Strength 4, Health 10.
+**Soldier.** Moves, guards, and when your nation is at war, attacks enemy units, holds enemy land, and takes
+enemy towns (see [War](#war)). Strength 4, Health 10.
+
+**Harpooner.** Moves 2 tiles, guards, and at war shoots enemy units from a distance (see
+[Harpooners](#harpooners)). Strength 3 when it shoots and 2 when it is attacked, Health 10.
 
 **Airship.** Flies 4 tiles a turn over anything, passing under bridges and over units on foot. The wind
 and storms change how far it gets (see [Wind and weather](#wind-and-weather)).
@@ -405,8 +424,8 @@ does and buy it with Science.
 | Tier | Stone (industry and defence) | Lore (growth, trade, and science) | Wind (airships and travel) |
 |---|---|---|---|
 | 1 | **Stonecraft**: build Skystone Mines | **Stargazing**: build Observatories | **Woodcraft**: build Sawmills |
-| 2 | **Cliffworks**: Builders make Cliff Gardens; town centers +1 Production | **Grafting**: Orchards +1 Food | **Skysails**: build Airships |
-| 3 | **Warding**: Soldiers +1 movement and cost 10 less | **Trade Winds**: build Bazaars | **Wayfinding**: Builders lay Lantern Paths; all units +1 movement |
+| 2 | **Cliffworks**: Builders make Cliff Gardens; town centers +1 Production | **Grafting**: Orchards +1 Food | **Skysails**: build Airships and, with War on, train Harpooners |
+| 3 | **Warding**: Soldiers +1 movement and cost 10 less; with War on, Builders can build forts | **Trade Winds**: build Bazaars | **Wayfinding**: Builders lay Lantern Paths; all units +1 movement |
 | 4 | **Deep Quarries**: Skystone Mines and Sawmills +1 Production | **Sky Charts**: town centers +2 Science; units and borders see 1 tile further | **Stormriding**: Airships +2 movement, and fly through storms at double cost without being caught |
 | 5 | **Anchorstones**: claiming tiles costs a quarter less; Builders can build bridges | **Cloud Archives**: Observatories +2 Science | **Sky Harbors**: Airships cost 20 less, Founders 15 less; towns can build Sky Docks |
 | 6 | **Stoneguilds**: growing into a city costs a quarter less | **Hearthlore**: population grows twice as fast | **Lamplighters**: new Builders have 2 more uses |
@@ -414,8 +433,8 @@ does and buy it with Science.
 | 8 | **Skyforges**: town centers +2 Production | **Star Ledgers**: Bazaars +2 Gold | **Windwardens**: all units +1 movement |
 | 9 | **Heartstone Works**: buildings cost half Production | **Great Almanac**: your capital makes 1 Gold a turn for each technology you know | **Tempest Sails**: Airships carry two units |
 
-"Town centers" means town and city centers alike. In war, Warding also helps a Soldier standing guard defend
-(see [War](#war)).
+"Town centers" means town and city centers alike. In war, Warding also helps a Soldier or Harpooner standing
+guard defend (see [War](#war)).
 
 ## Studies
 
@@ -431,27 +450,28 @@ Science still has a use:
 ## War
 
 War is a New Game choice, offered only when you have rivals (it is on by default). With it off, nations
-stay at peace all game and none of this section applies.
+stay at peace all game, borders are open, and none of this section or the four after it applies.
 
 **Declaring war.** Any nation may declare war on another: from a rival's town panel, from the list of
 nations (tap the standings panel), or by tapping an enemy unit beside your Soldier. The nation that
-declares can only attack and hold land from the next round, so the other side always has a turn's warning;
-the side declared on may strike back at once. Steady rivals may declare war on a nation close to the
-target; relaxed rivals never start a war.
+declares can only attack, cross the border, and hold land from the next round, so the other side always has a
+turn's warning; the side declared on may strike back at once. Steady rivals may declare war on a leader close
+to the target; relaxed rivals never start a war.
 
-**Attacking.** Only Soldiers fight. Select your Soldier and tap an enemy unit on foot next to it: the panel
-shows exactly what the attack will do, then tap **Attack**. There is no luck.
+**Attacking.** Only Soldiers and Harpooners fight. Select your Soldier and tap an enemy unit on foot next to
+it: the panel shows exactly what the attack will do, then tap **Attack**. There is no luck.
 
 - A unit's attack is its Strength times its Health; its defence is the same, raised or lowered by its
   defence bonuses. The two are compared, and the defender loses Health in proportion, at least 1. If it
   survives, the attacker loses some Health too. In an even fight between two unhurt Soldiers with no
   bonuses, the defender loses 5 Health and the attacker 3.
-- A unit that reaches 0 Health is lost. When the defender is lost, the attacker moves onto its tile.
-- Attacking ends the Soldier's turn, and its route or guard.
+- A unit that reaches 0 Health is lost. When the defender is lost, the attacking Soldier moves onto its tile,
+  unless that is the land of a third nation whose borders are closed to it.
+- Attacking ends the unit's turn, and its route or guard.
 - Builders and Founders can't fight back: attacked, they are lost. Airships and their passengers can't be
   attacked, and Airships don't attack.
 
-**Defence bonuses:**
+**Defence bonuses** add together:
 
 | Situation | Defence |
 |---|---|
@@ -460,26 +480,90 @@ shows exactly what the attack will do, then tap **Attack**. There is no luck.
 | On Crags or in Cloudwood | +25% |
 | On its own nation's land | +25% |
 | On a bridge | -25% |
+| In a fort of its own nation | +250% |
+| In the center of its own nation's town | +150% |
+| In the center of its own nation's city, or its capital | +200% |
 
-**Healing.** A unit that didn't fight since its last turn heals 2 Health at the start of its turn, or 3 on
-its own nation's land.
-
-**Towns.** Towns and cities can't be attacked, entered by an enemy, or taken, and units inside them can't be
-attacked, so no nation is ever wiped out. Units standing in an enemy town when a war begins step out to a
-nearby tile.
-
-**Holding land.** A Soldier standing on land of a nation it may attack (never a town center) holds that
-tile: the tile yields its owner nothing and carries none of its trade, by road or Sky Dock. If the Soldier
-stays on the same tile for 3 of its own turns, the tile is released: it becomes unclaimed, its building
-and improvement are lost (a Lantern Path stays), and anyone may claim or settle it. The holder gains
-nothing for free. Moving away starts the count again. Losing land never ends a nation's game.
+**Healing.** A unit that didn't fight since its last turn heals 2 Health at the start of its turn, 3 on
+its own nation's land, or 4 in one of its nation's forts.
 
 **On the map.** A health bar hangs over a wounded unit, and a flag in the holder's colour, with the turns
 left, stands beside a Soldier holding land. Tap a tile to see another nation's unit there, its Health, and
 whether the land is being held.
 
 **Peace.** There is no peace treaty: a war ends by itself after 8 rounds with no attack and no turn of
-holding land by either side. While you are at war, the standings show how many quiet rounds are left.
+holding land or besieging a town by either side. While you are at war, the standings show how many quiet
+rounds are left.
+
+**First times.** The first time a war, an escort, a fort, a Harpooner, a siege, or a defeat comes up in a game,
+its notification also explains what it means and what you can do.
+
+## Borders
+
+With War on, the borders between two nations at peace are closed.
+
+- Neither nation's units on foot may enter the other's land, and routes go around it. An Airship may fly over
+  it, but can't land a unit there. Bridges are never closed.
+- War opens the borders between the two nations: at once to the one war was declared on, and from the next
+  round to the one that declared it.
+- When a war ends, or when land is claimed, settled, founded on, or captured under another nation's unit, the
+  unit is escorted to the nearest free tile outside. That ends its orders, and its nation is told. A Builder that
+  has begun laying a road between towns retires instead.
+- The map draws the borders closed to you as a raised rail.
+
+## Holding land and forts
+
+**Holding land.** A Soldier standing on land of a nation it may attack holds that tile: the tile yields its
+owner nothing and carries none of its trade, by road or Sky Dock. If the Soldier stays on the same tile for 3
+of its own turns, the tile is released: it becomes unclaimed, its building and improvement are lost (a Lantern
+Path stays), and anyone may claim or settle it. The holder gains nothing for free. Moving away starts the
+count again. A town's center is taken by siege instead (see [Sieges and conquest](#sieges-and-conquest)).
+
+**Forts.** With Warding, a Builder can spend a use to build a fort on your own land, at least 3 tiles from your
+other forts. The tile can't have a building or another improvement (a Lantern Path is fine).
+
+- A Soldier or Harpooner standing in its own nation's fort is its **garrison**. It defends 250% better and
+  heals 1 more Health a turn.
+- While a fort is garrisoned, no enemy can hold its nation's land on the six tiles around it. A town's center
+  beside it isn't guarded: that needs a Soldier of its own.
+- An empty fort guards nothing, and an enemy can walk in, hold it, and destroy it like any other improvement.
+
+## Harpooners
+
+With Skysails, towns can train Harpooners (45 Production) in a game with War on.
+
+- A Harpooner shoots an enemy unit on foot up to 2 tiles away, or 3 from a garrisoned fort or a town of your
+  own. Your nation must be able to see the target.
+- It takes no damage back, and stays where it is when its target is lost. Shooting ends its turn.
+- It is weak when attacked, so keep a Soldier beside it.
+- It can garrison a fort or defend a town, but it can't hold enemy land or take towns.
+
+Select a Harpooner and a ring marks each unit it can shoot, with the Health the shot would take. A harpoon badge
+floats over your Harpooners that have a target.
+
+## Sieges and conquest
+
+**Entering a town.** At war, a Soldier can walk into an enemy town or city with nobody in its center, or destroy
+the unit defending it and move in. No other unit can enter an enemy town.
+
+**The siege.** While an enemy Soldier stands in the center, the town doesn't grow, its project stops, its center
+yields nothing, and it has no trade. The town's label counts the turns left. After 3 of the Soldier's turns the town
+is captured, or after 5 if it is a capital. The siege ends if the Soldier leaves or is destroyed; walls help only the
+town's own nation, so the Soldier inside gets nothing from them.
+
+**A captured town** changes hands with all its land and buildings, and stays a city if it was one. It loses a
+person (one always stays), and for 5 turns it is unsettled: it works on no project, and its people settle no land. Its
+land counts for its new owner at once, so a capture can win the game. It can be taken back the same way.
+
+**Losing a capital.** A nation that loses its capital rules from its settlement with the most people. While your own
+capital is under siege, a red banner says how many turns are left; tap it to go there.
+
+**Conquest.** A nation that loses its last town is defeated: its units are gone, and it plays no more turns. The last
+nation left wins by conquest. If your nation is defeated, the game is over.
+
+**Rivals at war** guard their capital and the towns in most danger, come to the relief of a besieged one, and
+train Harpooners once they know Skysails. A steady rival also goes for your towns, but for your capital only when you
+near the target or have no other town. A relaxed one never enters a town.
 
 ## Score, medals, and par
 
@@ -494,12 +578,14 @@ When a game ends, every nation gets a score:
 | City (towns don't count) | 15 |
 | Ruin you searched | 12 |
 | Study | 8 |
+| Town you took in war | 15 |
+| Capital you took in war | 25 more |
 
 **Par** is the turn on which the computer wins the same map alone, with your charter and the same
 settings but no rivals. It is worked out in the background a few moments into a game and shown under the
-top bar ("Par: turn 52").
+top bar ("Par: turn 88").
 
-**Medals** are only for a territory win (not for holding the most land when time runs out):
+**Medals** are only for a territory win (not for conquest, or for holding the most land when time runs out):
 
 | Medal | Against par | Without a par |
 |---|---|---|
@@ -508,12 +594,12 @@ top bar ("Par: turn 52").
 | Bronze | Won within 125% of par | Within 60% of the turn limit |
 
 There is no par in the rare game where the computer can't win the map; medals then go by the turn limit,
-counting 150 turns in a game without one. The game remembers your best score for each map size.
+counting 200 turns in a game without one. The game remembers your best score for each map size.
 
 ## The Daily Island
 
 **Daily Island** on the title screen plays one map a day, the same for everyone, picked by your device's
-date: a Medium map with medium islands and some bridges, 45 tiles to win in 150 turns, and one steady rival
+date: a Medium map with medium islands and some bridges, 90 tiles to win in 200 turns, and one steady rival
 with War on. You keep your name, colour, and charter from the New Game page.
 
 The button shows the day's result and your streak of days won in a row. A daily game's game-over screen
@@ -524,16 +610,16 @@ has **Copy Result**, which puts one line about how you did on the clipboard to s
 
 At the end of your turn your tiles pay out, projects advance, towns grow or shrink, and new people settle
 land. Then each rival plays its turn. At the start of your next turn, units on routes or exploring move on,
-wounded units heal, Soldiers holding enemy land count a turn, and storms catch Airships.
+wounded units heal, Soldiers holding enemy land or besieging a town count a turn, and storms catch Airships.
 
 You can't end the turn while a town has no project, or a unit with all its moves has no orders: **End Turn**
-selects the first one and tells you.
+selects the first one and tells you. A captured town that is still unsettled doesn't hold you up.
 
 Everything that happens goes into the **notification list**, the button under Menu, newest first:
 finished projects, new technologies, founded towns, towns growing, settling land, shrinking, or becoming
 cities, retired units, arriving or blocked routes, Airships caught by storms, ruins sighted and searched,
-the rivals' progress, and news of war (wars declared and ended, attacks, units lost, and land held and
-lost). Tap one to
+the rivals' progress, and news of war (wars declared and ended, attacks, units lost, units escorted over a
+border, land held and lost, sieges, towns captured, and nations defeated). Tap one to
 read it and jump to where it happened.
 
 ## Undo and the guide
@@ -558,10 +644,15 @@ itself off a few turns after the last step; turn it back on with **Guide** in Se
 - **Menu > Restart** offers a **New Map** (same choices, new seed) or the **Same Map** from turn 1. Restart
   keeps your charter and the game's War choice.
 - A finished game's autosave is removed.
-- Games saved in 0.2.0 or 0.1.0 still load, and play on by the rules they were started with: no fog of war, ruins,
-  weather, settling, placement bonuses, Sail Mills, Studies, rushing, Builder bridges, Sky Docks, or war,
-  and towns gain a person every 3 turns as they did then. They stay solo games without a charter.
-  Restarting one starts a new game with the 0.3.0 rules.
+- Games saved in an earlier version still load, and play on by the rules they were started with:
+  - A game from 0.3.0 keeps its own win target, turn limit, and distance between towns. Founders keep their old
+    price, new cities settle no extra land, and with War on, borders stay open and there are no forts,
+    Harpooners, or sieges.
+  - A game from 0.2.0 or 0.1.0 also has no fog of war, ruins, weather, settling, placement bonuses, Sail Mills,
+    Studies, rushing, Builder bridges, Sky Docks, or war, and its towns gain a person every 3 turns. It stays
+    a solo game without a charter.
+  - Restarting one starts a new game with the 0.4.0 rules, but with the win target, turn limit, distance between
+    towns, and War choice of the old game.
 
 ## Controls
 
@@ -584,7 +675,9 @@ itself off a few turns after the last step; turn it back on with **Guide** in Se
   Science, or free Builder is a big help in the first turns.
 - Found towns before you buy much land. Every tile you own makes the next claim dearer, but a new town
   brings its starting tiles for the price of a Founder.
-- Leave room. Towns can't be closer than 6 tiles, and each wants space for its borders and its settlers,
+- Build up as well as out. Each Founder costs more than the last, while a town that grows into a city settles
+  up to 3 tiles at once, works its land better, and reaches further.
+- Leave room. Towns must be at least 5 tiles apart, and each wants space for its borders and its settlers,
   so plant them where their reach covers fresh land rather than land you already hold.
 - Read the rings. When you place a building, each ring shows what it would add there: a Skystone Mine
   beside Spires or a Sawmill deep in Cloudwood is worth much more. A Sail Mill needs no technology, so an
@@ -600,6 +693,11 @@ itself off a few turns after the last step; turn it back on with **Guide** in Se
 - Wayfinding is worth an early detour into the Wind branch: it unlocks Lantern Paths and speeds up every unit.
 - When an island is full, look across the sky. An Airship with a Founder aboard reaches land no bridge
   does; ride the wind lanes and steer clear of storms.
-- Watch the standings. A steady rival near the target may declare war: a Soldier standing guard on your own
-  land defends 75% better, or 100% with Warding.
+- Watch the standings. Once you lead and near the target, a steady rival may declare war on you.
+- Never leave a town empty in a war. A lone enemy Soldier can walk in and take it, while a Soldier standing
+  guard in the center has the walls, your land, and its guard to help it.
+- If a town is besieged, bring Soldiers beside it at once and destroy the one inside: you have 3 turns, or 5 for
+  your capital. Harpooners can help from 2 tiles away.
+- Put a fort where an enemy would come in, and keep a Soldier in it. It protects every tile of yours around it, except a
+  town's center, which needs a Soldier of its own.
 - Stand Guard units you aren't using, so End Turn only stops for things that matter.

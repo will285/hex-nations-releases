@@ -5,6 +5,7 @@
 Found a nation on an island in the sky, raise towns into cities, string lantern-lit roads across the
 bridges between islands, and fly airships to the ones no bridge reaches. Race rival nations for the land,
 explore the sky under its cloud, and claim enough of the world before the turns run out to make it yours.
+Or settle it by war: besiege their towns, take their capitals, and be the last nation left.
 
 ![A nation spread over several islands in brass and steam, with the sky and drifting cloud far below](screenshots/overview.png)
 
@@ -53,10 +54,13 @@ only be reached by air, or by a bridge you build yourself.
 
 ### A steampunk world, built piece by piece
 
-Hex Nations has a new look: brass, steam, and teak among the clouds.
+Brass, steam, and teak among the clouds, with every settlement, building, improvement, and unit remade for
+this release.
 
-- Every town, city, building, and unit has a model of its own, and every tile is dressed with detail
-  that is always the same for that map, so a loaded game looks just as you left it.
+- Every town, city, building, and unit has a model of its own, with parts that turn, rock, or puff steam, and
+  every tile is dressed with detail that is always the same for that map, so a loaded game looks just as you
+  left it.
+- A town's roofs show its nation's charter.
 - You can always tell at a glance what a tile is, who owns it, what is built on it, and whose unit stands
   there. Your colour shows on house gables, banners, airship envelopes, and the rings your units stand on.
 - A selected unit is outlined, with a turning brass chevron over it, and a selected town washes its land in
@@ -97,7 +101,8 @@ turns of focus on Food, Gold, or Science.
 
 - People matter. A town's Food decides how many people it supports, and its population grows towards
   that number turn by turn.
-- A town with enough people can grow into a **city**: wider borders and better buildings.
+- A town with enough people can grow into a **city**: wider borders, better buildings, and up to 3 free
+  tiles settled at once, so building up wins land as well as spreading out.
 - The town card shows everything at a glance: population, what the town makes each turn, who it trades
   with, and how close it is to becoming a city, and the panel shows a small picture of the town itself.
 
@@ -125,7 +130,8 @@ turns of focus on Food, Gold, or Science.
 
 You win by territory, and you choose how to get it. Buy tiles one at a time with Gold, next to your
 border or across a bridge from it, at a price that climbs with every tile you own. Or train a
-**Founder**, walk it to fresh ground, and plant a whole new town. Tiles you can claim are ringed in white,
+**Founder**, walk it to fresh ground, and plant a whole new town; each Founder costs more than the last, so
+choose your ground well. Tiles you can claim are ringed in white,
 so the edge of your nation is always easy to read.
 
 ![Claiming a tile at the edge of the nation](screenshots/claim.png)
@@ -161,7 +167,7 @@ through. Units on foot and bridges don't notice the weather.
 
 ![An airship planning a flight across open sky](screenshots/airship.png)
 
-![A storm over the islands](screenshots/weather.png)
+![A storm drifting past the islands, with outlines showing where it will be next turn](screenshots/weather.png)
 
 ### Fog of war, exploring, and ruins
 
@@ -190,11 +196,11 @@ orders, and a shield, compass, or lantern shows a unit standing guard, exploring
 
 Spend Science on a tree of 27 technologies, nine tiers deep:
 
-- **Stone**: industry and defence. Mines, stronger town centers, cheaper land, cheaper cities, wider
+- **Stone**: industry and defence. Mines, forts, stronger town centers, cheaper land, cheaper cities, wider
   borders, and bridges of your own.
 - **Lore**: growth, trade, and science. Observatories, Bazaars, faster-growing towns, richer trade routes,
   and wider sight.
-- **Wind**: airships and travel. Sawmills, Airships, Lantern Paths, faster units, Sky Docks, and roads that
+- **Wind**: airships and travel. Sawmills, Airships, Harpooners, Lantern Paths, faster units, Sky Docks, and roads that
   speed you along.
 
 Tiers open as your nation learns more, from any branch, so you can spread evenly or push one branch far
@@ -215,26 +221,54 @@ ahead of the others.
 In a game with rivals, you choose at New Game whether war is allowed; solo games are always peaceful.
 
 - Any nation can declare war on another, and the declarer has to wait until the next round to strike, so
-  nobody is caught without warning.
-- **Soldiers** attack enemy units beside them, and there is no luck: before you tap **Attack**, the panel
-  shows you exactly what will happen. Standing guard, Crags, Cloudwood, and its own land help a defender;
-  a bridge leaves it exposed. Wounded units heal each turn they don't fight. Builders and Founders can't
-  fight back and are lost if attacked, and airships and their passengers can't be attacked at all.
+  nobody is caught without warning. A war ends by itself after 8 quiet rounds.
+- **No luck.** Before you tap **Attack**, the panel shows you exactly what will happen. Standing guard, Crags,
+  Cloudwood, a unit's own land, forts, and town walls all help a defender; a bridge leaves it exposed. Wounded
+  units heal each turn they don't fight.
+- **Closed borders.** At peace, no unit on foot may cross into another nation's land. War opens the way in.
 - **Holding land.** A Soldier standing on enemy land stops it yielding anything for its owner or carrying
   trade, and after 3 turns the tile is freed for anyone to claim, losing any building or improvement on it.
-- Towns can't be attacked, entered, or taken, so no nation is ever wiped out. A war ends by itself after
-  8 rounds with no attack and no land held.
 
 ![An attack preview on an enemy unit during a war](screenshots/war.png)
+
+**Forts.** Learn Warding and your Builders can put up forts. A Soldier or Harpooner standing in one defends 250%
+better and heals faster, and no enemy can hold your land around it while it stands.
+
+![A fort with a Harpooner in it at the edge of the nation, and an enemy Soldier close by](screenshots/fort.png)
+
+**Harpooners.** Learn Skysails and your towns can train Harpooners, who shoot enemy units from 2 tiles away, or 3 from
+a fort or town, and take no damage back. A ring marks every unit they can shoot, with what the shot would do. They are
+weak up close and can't hold land, so keep Soldiers beside them.
+
+![A Harpooner in a fort about to shoot an enemy Soldier, with the damage shown under its target](screenshots/harpooner.png)
+
+### Sieges and conquest
+
+Towns, cities, and even capitals can change hands.
+
+- Walk a Soldier into an enemy town that nobody is defending, or fight your way in, and the siege begins. The town
+  stops growing, building, and trading, and after 3 turns (5 for a capital) it is yours, with all its land and
+  buildings.
+- Walls make a defended town hard to storm, and a defended city or capital harder still. An empty one falls to a
+  single Soldier, so guard yours. If a town is besieged, drive the Soldier out before the count runs down.
+- A nation that loses its capital rules on from its largest town. One that loses its last town is defeated, and the
+  last nation left wins by **conquest**.
+- Rivals defend their towns, come to the relief of besieged ones, and, at a steady pace, come for yours. Relaxed rivals
+  never take a town.
+- The first time each part of war comes up in a game, its notification explains what it means and what you can do.
+
+![A rival's town under siege, with the turns left on its label](screenshots/siege.png)
+
+![A red banner warns that your own capital is under siege](screenshots/capital-siege.png)
 
 ### Score, medals, and the Daily Island
 
 - **Score.** Every game ends with a score for your land, people, technologies, trade routes, cities, ruins
-  searched, and Studies, line by line. With rivals, every nation's score is listed, and the game remembers
+  searched, Studies, and towns taken in war, line by line. With rivals, every nation's score is listed, and the game remembers
   your best score for each map size.
 - **Medals and par.** A few moments into each game, the game works out **par**: the turn on which the
-  computer would win your map alone, with your charter. Win by territory and you earn a gold, silver, or
-  bronze medal for how you did against it.
+  computer would win your map alone, with your charter. Win by territory no later than 125% of par and you
+  earn a gold, silver, or bronze medal for how you did against it.
 - **The Daily Island.** One map a day, the same for everyone, with one steady rival and war on. The title
   screen shows the day's result and your streak of days won in a row, and **Copy Result** puts a line on
   your clipboard to share. Nothing is sent anywhere.
@@ -259,7 +293,7 @@ In a game with rivals, you choose at New Game whether war is allowed; solo games
 - A **minimap** shows the whole world and your place in it. Tap it to jump anywhere, drag its corner to
   resize it, or fold it away.
 - A **notification list** keeps every event (finished projects, new technologies, growing towns, settled
-  land, ruins found, storms, rivals' progress, and wars) so nothing is lost if you look away. Tap one to
+  land, ruins found, storms, rivals' progress, wars, and sieges) so nothing is lost if you look away. Tap one to
   jump to where it happened.
 - The game **autosaves** every turn and whenever you leave, and there are three save slots of your own.
   **Continue** picks up where you stopped.
@@ -274,11 +308,10 @@ In a game with rivals, you choose at New Game whether war is allowed; solo games
 Hex Nations is in active development. These are ideas being considered for later. They are plans, not
 promises: details will change, and some may not make it.
 
-**Busier rivals.** Rival nations that lay Lantern Paths for trade, train Builders, and fly Airships to
-reach other islands.
+**Busier rivals.** Rival nations that lay Lantern Paths for trade, train Builders, build forts, and fly
+Airships to reach other islands.
 
-**More to war.** Airships that fight, more kinds of fighting unit, and ways to make peace, such as offered
-truces and alliances.
+**More to war.** Airships that fight, and ways to make peace, such as offered truces and alliances.
 
 **New game modes.**
 

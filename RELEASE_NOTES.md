@@ -2,9 +2,92 @@
 
 Newest release first. Download the latest build from the [latest release](../../releases/latest) page.
 
+- [0.4.0 (alpha), 2026-12-22](#040-alpha-2026-12-22)
 - [0.3.0 (alpha), 2026-12-18](#030-alpha-2026-12-18)
 - [0.2.0 (alpha), 2026-12-17](#020-alpha-2026-12-17)
 - [0.1.0, 2026-12-17](#010-2026-12-17)
+
+## 0.4.0 (alpha), 2026-12-22
+
+Towns can now be taken. War in Hex Nations grows up in this release: borders close at peace, forts and
+Harpooners defend them, and sieges can win you a rival's towns, its capital, and the whole game. The race for land is
+twice as long, building a nation up counts for as much as spreading out, and nearly every model in the world has been
+remade.
+
+### What's new
+
+**Sieges and conquest**
+
+- **Sieges.** At war, a Soldier can walk into an enemy town with nobody in its center, or destroy its defender and move
+  in. While it stands there the town's growth, project, and trade stop, and after 3 turns (5 for a capital) the town is
+  captured with all its land and buildings.
+- A captured town loses a person and is unsettled for 5 turns: it works on no project and settles no land. It can be
+  taken back the same way.
+- **Walls.** A unit in the center of its own nation's town defends 150% better, and 200% in a city or a capital.
+- **Conquest.** A nation that loses its capital rules from its settlement with the most people. One that loses its last
+  town is defeated, and the last nation left wins. If your nation is defeated, the game is over.
+- A red banner stays up while your own capital is under siege. Tap it to go there.
+- Each town you take adds 15 points to your score, and a capital 25 more.
+
+**Borders, forts, and Harpooners**
+
+- **Closed borders.** With War on, no unit on foot may enter the land of a nation it is at peace with, and an Airship
+  can't land one there. War opens the way in. When a war ends, or land is claimed under a unit, the unit is escorted to
+  the nearest free tile outside (a Builder partway through laying a road retires instead).
+- **Forts.** With Warding, a Builder can build a fort on your land, at least 3 tiles from your others. A Soldier or
+  Harpooner in it defends 250% better and heals 1 more a turn, and no enemy can hold your land on the six tiles
+  around it (a town's center still needs a Soldier of its own).
+- **Harpooners** (45 Production, need Skysails) shoot enemy units on foot from 2 tiles away, or 3 from a fort or one of
+  your towns, and take no damage back. They are weak when attacked and can't hold land or take towns.
+
+**Smarter rivals at war**
+
+- At war, rivals guard their capital and the towns in most danger, relieve a besieged town, and train Harpooners. Steady
+  ones also come for your towns, but for your capital only when you near the target or have no other town. Relaxed ones
+  never take a town.
+
+**Growing your nation**
+
+- When a town grows into a city, its people settle up to 3 free tiles in reach at once.
+
+**A remade world**
+
+- Every settlement, building, unit, and improvement has a new, more detailed model, and so do the trees, crags, bridges,
+  and paths. Buildings are larger on the map, and a town's roofs show its nation's charter.
+- New sounds for a shot, a siege, a captured town, a new fort, and the endings conquest brings.
+
+**Help when you want it**
+
+- The first time each part of war comes up in a game, its notification also says what it means and what you can do.
+- How to Play covers borders, forts, Harpooners, sieges, and conquest.
+
+### Changes
+
+- **Win targets are doubled**: 60, 90, 120, 160, or 200 tiles, with 90 in the standard game and on the Daily Island.
+  Turn limits are now 150, 200, 300, or none, with 200 as the standard. Expect a game to last about twice as long.
+- Relaxed rivals now pace themselves to win around turn 140 (it was 75), and still stop a tile short of the target.
+- Towns can stand one tile closer: they must be more than 4 tiles apart (it was 5).
+- Each Founder costs 30 Production more for every town you have beyond the capital, and every Founder you have or are
+  training: 60, 90, 120, and so on.
+- Towns could not be attacked, entered, or taken before. With War on, leave a Soldier in yours.
+- Panels that hold too much for a small screen now scroll instead of running off it, a message moves beside a tall panel
+  instead of covering it, and taps on scrolling buttons and lists are more forgiving.
+- Finding a route, for your units and your rivals', is about three times quicker.
+- Rivals no longer get stuck behind their own idle units.
+
+### Install
+
+1. Download `HexNations-0.4.0.apk` from the release on your Android phone and open it.
+2. If Android asks, allow your browser to install unknown apps.
+3. Play Protect may warn that the game isn't from the Play Store; choose to install anyway.
+
+Install it over any older version: your saved games are kept. A game saved in an earlier version carries on by the
+rules it was started with, though relaxed rivals in it now buy land more slowly. One from 0.3.0 keeps its win target, turn limit, town spacing, and Founder price, and has no closed
+borders, forts, Harpooners, or sieges. Start a new game to play with everything new.
+
+**Needs:** Android 8.0 or newer on a 64-bit (arm64) phone.
+
+Found a bug or have an idea? Open an [issue](../../issues).
 
 ## 0.3.0 (alpha), 2026-12-18
 
